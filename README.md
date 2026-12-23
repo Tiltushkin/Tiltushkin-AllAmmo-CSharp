@@ -1,14 +1,14 @@
 # Tiltushkin-AllAmmo-CSharp
 
-Updated C# version of the VAFELZ all-ammo trader for **SPT / SP-Tushonka 4.1.x**.
+Updated C# version of the VAFELZ all-ammo trader for **SPT / SP-Tushonka 5.0.x**.
 
 ## Compatibility
 
 - Targets `.NET 10`.
-- Built against the renamed `SPTushonka.Common`, `SPTushonka.DI`, and `SPTushonka.Server.Core` NuGet packages (`4.1.3`).
-- Mod metadata accepts SPT `~4.1.3` (4.1.3 and later compatible 4.1.x releases).
+- Built against the renamed `SPTushonka.Common`, `SPTushonka.DI`, and `SPTushonka.Server.Core` NuGet packages (`5.0.0`).
+- Mod metadata accepts SPT `~5.0.0` (5.0.x releases).
 
-The public C# namespaces remain `SPTarkov.*` in SPT 4.1.x; only the NuGet package IDs were renamed to `SPTushonka.*`.
+The public C# namespaces remain `SPTarkov.*` in SPT 5.0.x; only the NuGet package IDs were renamed to `SPTushonka.*`.
 
 ## 4.0 -> 4.1 migration changes
 
